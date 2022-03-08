@@ -8,7 +8,7 @@
 2. Setup Django: [Django Quick Installation Guide](https://docs.djangoproject.com/en/4.0/intro/install/)  
 3. Setup DB(PostgreSQL) and connect with the backend  
 4. Explore Django admin  
-5. Go through the Tutorial (section 1,2,3) and Implement the exerceise: [Start here](https://docs.djangoproject.com/en/4.0/intro/tutorial01/)
+5. Go through the Tutorial (section 1,2,3) and Implement the exerceise(Polls app): [Start here](https://docs.djangoproject.com/en/4.0/intro/tutorial01/)
 6. Discuss the learning outcomes with your supervisor. Get clarifications on the things that you didn't quite understand.  
 
 ## Django Rest
