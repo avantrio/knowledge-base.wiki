@@ -1,4 +1,4 @@
-# Django Training:
+# Django Training
 
 **Only follow official documentation and additional resources listed below. If you don't understand anything in the docs ask from your immediate supervisor**
 
