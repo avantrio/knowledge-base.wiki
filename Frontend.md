@@ -1,13 +1,13 @@
-# React training
+# React Training
 [wip]
 
-# React developer reference
+# React Developer Reference
 [wip]
 
 
 # Gotchas
 
-## Trailing slashes in URLs
+## Trailing Slashes in URLs
 
 When you are integrating APIs always make sure that the trailing slash is there.
 
