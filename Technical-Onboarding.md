@@ -6,8 +6,6 @@ At the end of each milestone, Create a Pull request and request review from the 
 
 Extending Bootstrap to implement a given design system. 
 
-Plan the component breakdown and Implement the components in isolation. 
-
 Expected to gain following skills;
 
 1. Usage of SCSS variables
