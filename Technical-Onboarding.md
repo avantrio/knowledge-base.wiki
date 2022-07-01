@@ -34,8 +34,7 @@ Expected to gain following skills;
 2. Handling Modals
 3. Usage of Paginated Table Component
 4. Data fetching and state management through RTK/RTKQ
-5. Local state management through RTK?
-6. understanding of Redux internals? (working without RTK?)
+5. Local state management through RTK
 7. Adhering to general coding practices.
 
 ## Milestone 4 (optional)
