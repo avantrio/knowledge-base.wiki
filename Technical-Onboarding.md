@@ -12,10 +12,17 @@ Expected to gain following skills;
 
 1. Usage of SCSS variables
 2. Extending Bootstrap UI to implement the given design system
-3. Basic component breakdown practices in React
-4. HTML/CSS Best practices
 
 ## Milestone 2
+
+Plan the component breakdown and Implement the components in isolation. 
+
+Expected to gain following skills;
+
+1. Basic component breakdown practices in React
+2. HTML/CSS Best practices
+
+## Milestone 3
 
 Put the implemented components into a responsive layout.
 
@@ -24,7 +31,7 @@ Expected to gain following skills;
 1. Usage of Bootstrap for responsive UI implementations
 2. Responsive UI implementation best practices.
 
-## Milestone 3
+## Milestone 4
 
 Use boilerplate components and patterns to implement functionality.
 
@@ -37,7 +44,7 @@ Expected to gain following skills;
 5. Local state management through RTK
 7. Adhering to general coding practices.
 
-## Milestone 4 (optional)
+## Milestone 5 (optional)
 
 1. Improve component breakdown
 2. Add animations (use Framer motion)
