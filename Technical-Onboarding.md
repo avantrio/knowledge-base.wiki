@@ -1,5 +1,7 @@
 # Frontend 
 
+At the end of each milestone, Create a Pull request and request review from the supervisor.
+
 ## Milestone 1
 
 Extending Bootstrap to implement a given design system. 
