@@ -1,6 +1,6 @@
-# Frontend 
-
 At the end of each milestone, Create a Pull request and request review from the supervisor.
+
+# Frontend 
 
 ## Milestone 1
 
