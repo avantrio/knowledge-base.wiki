@@ -1,6 +1,20 @@
-At the end of each milestone, Create a Pull request and request review from the supervisor.
+# General Instructions (for the trainee)
+1. Create a personal private repo. Use https://github.com/avantrio/boilerplate-v3 as the starting boilerplate.
+2. Give repo access to supervisor.
+3. Go through the exercise milestone by milestone. 
+4. At the end of each milestone, Create a Pull request and request review from the supervisor.
+5. Follow the internal git workflow standards described [here](https://github.com/avantrio/knowledge-base/wiki/Git-Decorum) for the above.
 
-# Frontend 
+# Frontend
+This is a bookmark manager for managing different types of links. (main focus is to manage google docs links, figma links etc. that we work with on a daily basis).
+Following features are should be developed.
+1. Users can register and create accounts for themselves.
+2. Users can log-in to their account.
+3. Users can create/view/update/delete collections.
+4. Users can create/view/update/delete links.(link should always belong to one collection)
+
+refer to the below postman collection for API documentation:
+https://www.getpostman.com/collections/da6ea8d568271eae71da
 
 ## Milestone 1
 
