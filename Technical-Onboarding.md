@@ -44,8 +44,18 @@ Expected to gain following skills;
 2. Responsive UI implementation best practices.
 
 ## Milestone 4
+Implement the login/register functionality.
 
-Use boilerplate components and patterns to implement functionality.
+Expected to gain following skills;
+
+1. Understand how the auth flow work.
+2. Form handling with Formik including form validation with Yup
+3. Data fetching and state management through RTKQ.
+4. Adhering to general coding practices.
+
+## Milestone 5
+
+Use boilerplate components and patterns to implement the rest of the functionality.
 
 Expected to gain following skills;
 
@@ -56,7 +66,7 @@ Expected to gain following skills;
 5. Local state management through RTK
 7. Adhering to general coding practices.
 
-## Milestone 5 (optional)
+## Milestone 6 (optional)
 
 1. Improve component breakdown
 2. Add animations (use Framer motion)
