@@ -20,7 +20,7 @@ https://www.getpostman.com/collections/da6ea8d568271eae71da
 
 Extending Bootstrap to implement a given design system. 
 
-For this create a separate page for the design system. This won't be a part of the app. This is just to see the design system visually during the implementation. Implement the components show in the UI guide section in the Figma. You can remove page once the milestone is over.
+For this create a separate page for previewing the design system components. This won't be a part of the app. This is just to see the design system visually during the implementation. Implement the components show in the UI guide section in the Figma. You can remove page once the milestone is over.
 
 Expected to gain following skills;
 
