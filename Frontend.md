@@ -2,7 +2,11 @@
 [wip]
 
 # React Developer Reference
-[wip]
+
+## Usage of `useEffect`
+
+1. `useEffect` is for side effects. Try to keep main business logic flow out of it as much as possible.
+2. Usually you’ll want to declare functions needed by an effect inside of it. There are few alternatives as well. check the reference. [ref](https://reactjs.org/docs/hooks-faq.html#is-it-safe-to-omit-functions-from-the-list-of-dependencies)
 
 
 # Gotchas
