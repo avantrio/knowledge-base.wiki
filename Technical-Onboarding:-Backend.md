@@ -1,7 +1,7 @@
 # Overview
 This exercise aims to get you to familiarize you with our backend engineering practices and standards at Avantrio. You're given a scenario and a set of requirements. You'll be incrementally implementing the requirements. To manage the process we've broken the process into milestones. At the end of each milestone get your supervisor's feedback. Milestones and the scenario is described below.
 
-## Milestones
+# Milestones
 
 ## Milestone 1
 
