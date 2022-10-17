@@ -1,5 +1,3 @@
-# React Training
-[wip]
 
 # React Developer Reference
 
