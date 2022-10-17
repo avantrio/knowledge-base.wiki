@@ -1,5 +1,70 @@
 # Backend
 
+[Milestone 1](https://www.notion.so/Milestone-1-d8b81328e2ec4925b7ffebb1382df2a2)
+
+## Milestone 1
+
+### Tasks
+
+1. Understand the given requirement
+2. Model the Entity-Relationship Diagram(ERD) with the relationships and cardinalities. 
+3. Go through Django documentation and be familiar with the Django Models concept.
+4. Implement the identified entities and relationships using Django models.
+
+### Skills to develop
+
+1. Ability to identify all the relevant entities and their relationships with correct cardinalities and properly model it in an ERD.
+2. Ability to implement entities and relationships with Django models.
+
+## Milestone 2
+
+### Tasks
+
+1. Study the Django REST boilerplate.
+2. Go through Django REST  documentation and be familiar with concepts of serializers and viewsets.
+3. Implement the basic CRUD operations following the basics of REST API guidelines for the identified entities while validating data from Django REST serializers and ViewSet classes. (No need to do any changes to the default auth enabled in the boilerplate).
+
+### Skills to develop
+
+1. Ability to develop a simple CRUD adhering to REST guidelines.
+2. Ability to use ViewSet classes (ViewSet, ModelViewSet, APIViewSet .. simply any ViewSet class available in DjngoRest) for quick implementation of basic CRUDs.
+3. Data validation using serializers
+
+## Milestone 3
+
+### Tasks
+
+1. Handle permission levels for each method of all the endpoints for different types of user roles available.
+2. Manage data returned from endpoints depending on the user accessing the endpoint.
+3. Implement business logic in the services layer.
+
+### Skills to develop
+
+1. Handling multiple permission levels for different roles and defining permission classes.
+2. Using multiple serializers to handle different scenarios of data returning.
+
+## Milestone 4
+
+### Tasks
+
+1. Implement endpoints with nested resources.
+2. Implement endpoints for action-like scenarios (e.g. dispatching an order).
+
+### Skills to develop
+
+1. Ability to identify and implement endpoints with nested resources.
+2. Ability to understand properly the resources and the changes to them in a given action-like scenario and model in a RESTful way.
+
+## Milestone 5
+
+### Tasks
+
+1. Implement a task with an async nature
+
+### Skills to develop
+
+1. Ability to understand when to use an async approach and implement it.
+
 ## Scenario
 ### Overview
 
@@ -23,9 +88,9 @@ During an online consultation or after assessing answers to a form’s questions
 
 ### Request for Vaccines
 
-Users who wishes to travel in the near future can add their destination country to see the recommended vaccines before departure. They can also view the nearest pharmacies with vaccine availability. If the users prefer to consult a doctor before they can book a video consultation via the platform.
+Users who wish to travel in the near future can add their destination country to see the recommended vaccines before departure. They can also view the nearest pharmacies with vaccine availability. If the users prefer to consult a doctor before they can book a video consultation via the platform.
 
 ### Dispense Medicine
 
 Prescribed medicine prescriptions can be dispensed by any pharmacy that has been registered on the GPService platform. Patients will be able to identify their nearest pharmacy according to the postal code. Once the patient brought the prescription to a registered pharmacy, pharmacy users can verify the prescription through GPService platform and dispense medicine according to availability. 
-Pharmacy users can also access the prescription orders which are directly sent to pharmacies through the platform. They can either accept or reject each order with proper reason. Once the order is prepared, the patient will be notified.
+Pharmacy users can also access prescription orders which are directly sent to pharmacies through the platform. They can either accept or reject each order with the proper reason. Once the order is prepared, the patient will be notified.
