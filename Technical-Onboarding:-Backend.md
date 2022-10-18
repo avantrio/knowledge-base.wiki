@@ -95,3 +95,7 @@ Users who wish to travel in the near future can add their destination country to
 
 Prescribed medicine prescriptions can be dispensed by any pharmacy that has been registered on the GPService platform. Patients will be able to identify their nearest pharmacy according to the postal code. Once the patient brought the prescription to a registered pharmacy, pharmacy users can verify the prescription through GPService platform and dispense medicine according to availability. 
 Pharmacy users can also access prescription orders which are directly sent to pharmacies through the platform. They can either accept or reject each order with the proper reason. Once the order is prepared, the patient will be notified.
+
+## Use cases
+
+https://avantrio.atlassian.net/wiki/spaces/GPS/pages/292159502/Specification
