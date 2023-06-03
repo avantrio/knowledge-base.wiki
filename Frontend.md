@@ -10,6 +10,9 @@
 6. 🥡 CSS Flexbox quick reference - [https://css-tricks.com/snippets/css/a-guide-to-flexbox/#aa-flexbox-properties](https://css-tricks.com/snippets/css/a-guide-to-flexbox/#aa-flexbox-properties)
 7. 🔲 CSS Grid quick reference - [https://css-tricks.com/snippets/css/complete-guide-grid/#aa-css-grid-properties](https://css-tricks.com/snippets/css/complete-guide-grid/#aa-css-grid-properties)
 
+## recording media in browser
+https://web.dev/media-recording-audio/
+
 ## Usage of `useEffect`
 
 1. `useEffect` is for side effects. Try to keep the main business logic flow out of it as much as possible.
