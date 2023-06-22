@@ -16,6 +16,8 @@ Following features are should be developed.
 refer to the below postman collection for API documentation:
 https://www.getpostman.com/collections/da6ea8d568271eae71da
 
+UI design is available [here](https://www.figma.com/file/NAR6QkWgP2xesWykWhxvxK/Technical-Onboarding---FE?type=design&node-id=0-1&mode=design&t=7NQlUBLJzIaYbfDf-0)
+
 ## Milestone 1
 
 Extending Bootstrap to implement a given design system. 
