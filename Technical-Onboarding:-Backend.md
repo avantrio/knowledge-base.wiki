@@ -8,7 +8,7 @@ This exercise aims to get you to familiarize you with our backend engineering pr
 ### Tasks
 
 1. Understand the given requirement
-2. Model the Entity-Relationship Diagram(ERD) with the relationships and cardinalities. Use [Crows Foot Notation.](https://vertabelo.com/blog/crow-s-foot-notation/) for this.
+2. Model the Entity-Relationship Diagram(ERD) with the relationships and cardinalities. Use [Crows Foot Notation](https://vertabelo.com/blog/crow-s-foot-notation/) for this.
 3. Go through Django documentation and be familiar with the Django Models concept.
 4. Implement the identified entities and relationships using Django models.
 
