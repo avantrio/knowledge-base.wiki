@@ -1,6 +1,13 @@
 # Overview
 This exercise aims to get you to familiarize you with our backend engineering practices and standards at Avantrio. You're given a scenario and a set of requirements. You'll be incrementally implementing the requirements. To manage the process we've broken the process into milestones. At the end of each milestone get your supervisor's feedback. Milestones and the scenario is described below.
 
+# General Instructions (for the trainee)
+1. Create a personal private repo. Use https://github.com/avantrio/boilerplate-v3 as the starting boilerplate.
+2. Give repo access to supervisor.
+3. Go through the exercise milestone by milestone. 
+4. At the end of each milestone, Create a Pull request and request review from the supervisor.
+5. Follow the internal git workflow standards described [here](https://github.com/avantrio/knowledge-base/wiki/Git-Decorum) for the above.
+
 # Milestones
 
 ## Milestone 1
