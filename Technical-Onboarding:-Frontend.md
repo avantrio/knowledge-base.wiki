@@ -14,7 +14,8 @@ Following features are should be developed.
 4. Users can create/view/update/delete links.(link should always belong to one collection)
 
 refer to the below postman collection for API documentation:
-https://www.getpostman.com/collections/da6ea8d568271eae71da
+https://www.getpostman.com/collections/da6ea8d568271eae71da  
+alternatively you can manullay import the json: file https://www.dropbox.com/scl/fi/2aetf1tjpgwh45n76en9b/frontend-training-postman-collection.json?rlkey=s9pd0by6cckerrddi2cu35u2g&dl=0 (make sure to set the HOST url to `https://avantrio-frontend-training.herokuapp.com/` if you do the manual import)
 
 UI design is available [here](https://www.figma.com/file/NAR6QkWgP2xesWykWhxvxK/Technical-Onboarding---FE?type=design&node-id=0-1&mode=design&t=7NQlUBLJzIaYbfDf-0)
 
