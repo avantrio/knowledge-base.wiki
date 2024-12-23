@@ -41,7 +41,7 @@ Plan the component breakdown and Implement the components in isolation.
 Expected to gain following skills;
 
 1. Basic component breakdown practices in React
-2. HTML/CSS Best practices
+2. HTML/CSS Best practices ([This CSS Guide](https://web.dev/learn/css) by Google is a really good refernce to learn the basics of CSS. The first 8 sections would be enough for you for this milestone)
 
 ## Milestone 3
 
@@ -50,7 +50,7 @@ Put the implemented components into a responsive layout.
 Expected to gain following skills;
 
 1. Usage of Bootstrap for responsive UI implementations
-2. Responsive UI implementation best practices.
+2. Responsive UI implementation best practices. (Follow the section 9 to 16 of the [Google CSS Guide](https://web.dev/learn/css) to learn about these. You can also stydy thes layout implementations patterns in the [this section](https://web.dev/patterns/layout) of their guide)
 
 ## Milestone 4
 Implement the login/register functionality.
